@@ -4,6 +4,7 @@ import docker from '../images/gallery/Docker/cover.png'
 import pythonAutomation from '../images/gallery/Python Automation/cover.png'
 import webDevelopment from '../images/gallery/Web Development/cover.jpg'
 import uiuxDesign from '../images/gallery/UI UX Design/cover.jpg'
+import pythondata from  '../images/gallery/pythonData/cover.jpeg'
 
 const events = [
     {   
@@ -41,6 +42,12 @@ const events = [
         title : 'Web Development',
         date : '5th June - 7th June 2022',
         description : "Web development workshop introduced participants to HTML, CSS, and JavaScript through hands-on projects like building a personal website or a simple app. Also, they were acquainted to responsive design, version control with Git, and basic website deployment using GitHub Pages. Learn to create websites from scratch in this beginner-friendly Web Development session! Explore the fundamentals of HTML, CSS, and JavaScript, and get hands-on experience building responsive and interactive web pages. You’ll also get an introduction to modern development tools, best practices, and how websites actually work behind the scenes. By the end of the session, you’ll have built your own basic website and gained the confidence to dive deeper into the world of web development."
+    },
+    {
+        eventImage: pythondata,
+        title : 'Python for Data Science',
+        date : '8th June - 11th June 2026',
+        description : "This workshop introduces participants to the world of data science using Python. They will learn about libraries like pandas, numpy, and matplotlib to analyze and visualize data. The course covers fundamental concepts of data analysis, including data cleaning, manipulation, and visualization techniques. Through hands-on projects, participants will gain practical experience in solving real-world data problems. This workshop is ideal for students interested in pursuing a career in data science or looking to enhance their analytical skills with PythonPython is a powerful and widely used programming language in the field of Data Science. It helps in collecting, cleaning, analyzing, and visualizing large amounts of data. Libraries like NumPy, Pandas, Matplotlib, and Scikit-learn make data processing and machine learning easier. Python is popular because of its simple syntax, flexibility, and extensive library support.."
     }
 ]
 
