@@ -35,8 +35,7 @@ const d = nameFile(require.context('../images/gallery/Docker', false, /\.(png|jp
 const pa = nameFile(require.context('../images/gallery/Python Automation', false, /\.(png|jpe?g|svg)$/));
 const ud = nameFile(require.context('../images/gallery/UI UX Design', false, /\.(png|jpe?g|svg)$/));
 const wd = nameFile(require.context('../images/gallery/Web Development', false, /\.(png|jpe?g|svg)$/));
-const pds = nameFile(require.context('../images/gallery/pythonData ', false, /\.(png|jpe?g|svg)$/));
-
+const pds = nameFile(require.context('../images/gallery/pythonData/', false, /\.(jpg|jpeg|png|svg)$/));
 // Gallery collection
 const gallery = [
     galleryObject('School Visit', sv),
